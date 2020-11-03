@@ -16,6 +16,7 @@ Bạn muốn trải nghiệm, tìm hiểu về [hệ điều hành linux](https:
 + Cấu hình khuyến cáo : Ổ cứng : 100GB , RAM : 8GB đối với 64bit.
 
 Cài đặt VMware Wokstation
+
 Bước 1: Mở file setup vmware vừa tải về Click chọn Next
 
 Bước 2: Đánh dấu check vào ô “I accept the terms in the License Agreement”, sau đó tiếp tục bấm Next
@@ -32,6 +33,7 @@ Sau khi cài đặt xong, click chọn Finish để hoàn tất việc cài đ�
 ### Cài đặt Centos 7.
 
 Sau khi cài đặt VMware xong chúng ta tiến hành cài đặt centos 7 như sau:
+
 Bước 1: Khởi động máy ảo VMware > File > New Virtual Machine.
 
 Bước 2: Chọn Custom > Next.
