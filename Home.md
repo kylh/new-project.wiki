@@ -94,5 +94,3 @@ Bước 28: Tạo tài khoản mới để đăng nhập vào hệ thống.
 Bước 29: Set mật khẩu cho tài khoản của bạn vừa tạo lúc nãy. LƯU Ý 2 MẬT KHẨU ROOT VÀ USER KHÁC NHAU
 
 Bước 30: Giờ ta đã có thể chạy được Centos trên máy ảo VMware.
-
-[John_Gruber](https://en.wikipedia.org/wiki/John_Gruber "Markdown Creator")
