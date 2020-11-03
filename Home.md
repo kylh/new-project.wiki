@@ -19,9 +19,13 @@ Cài đặt VMware Wokstation
 Bước 1: Mở file setup vmware vừa tải về Click chọn Next
 
 Bước 2: Đánh dấu check vào ô “I accept the terms in the License Agreement”, sau đó tiếp tục bấm Next
+
 Bước 3: Bước này chọn nơi mà phần mềm được lưu trữ trên máy tính của bạn, nếu không muốn thay đổi thì ta để mặc định, rồi chọn Next.
+
 Bước 4: Tiếp tục chọn Next
+
 Bước 5: Đánh dấu check vào ô “Desktop” để phần mềm tạo một icon ngoài Desktop giúp bạn truy cập chương trình nhanh hơn, sau đó chọn Next.
+
 Bước 6: Bấm chọn Install để bắt đầu tiến trình cài đặt phần mềm vào máy tính.
 Sau khi cài đặt xong, click chọn Finish để hoàn tất việc cài đặt và bạn đã có thể sử dụng phần mềm.
 
