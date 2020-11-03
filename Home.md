@@ -10,7 +10,7 @@ Bạn muốn trải nghiệm, tìm hiểu về [hệ điều hành linux](https:
 ## Các bước cài đặt Centos 7 trên VMware.
 ### Chuẩn bị:
 
-+ [Tải VMware workstation Pro 15.5](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html)
++ [Tải VMware workstation Pro 15.5](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html "abc")
 + [Souce ios centos 7](www.centos.org/download/)
 + Cấu hình tối thiểu : Ổ cứng : 40 GB , RAM : 4G
 + Cấu hình khuyến cáo : Ổ cứng : 100GB , RAM : 8GB đối với 64bit.
