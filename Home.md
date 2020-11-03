@@ -1,1 +1,4 @@
-![Atom](https://tungphatcomputer.com/huong-dan-cai-dat-centos-7.html)
+### Hướng dẫn cài đặt Linux Centos 7 trên Vmware
+## Bài chia sẻ: Hướng dẫn cài đặt Linux Centos 7 trên Vmware
+
+
