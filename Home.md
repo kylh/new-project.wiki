@@ -10,7 +10,7 @@ Bạn muốn trải nghiệm, tìm hiểu về [hệ điều hành linux](https:
 ## Các bước cài đặt Centos 7 trên VMware.
 ### Chuẩn bị:
 
-+ [Tải VMware workstation Pro 15.5](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html "abc")
++ [Tải VMware workstation Pro 15.5](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html)
 + [Souce ios centos 7](www.centos.org/download/)
 + Cấu hình tối thiểu : Ổ cứng : 40 GB , RAM : 4G
 + Cấu hình khuyến cáo : Ổ cứng : 100GB , RAM : 8GB đối với 64bit.
@@ -94,3 +94,5 @@ Bước 28: Tạo tài khoản mới để đăng nhập vào hệ thống.
 Bước 29: Set mật khẩu cho tài khoản của bạn vừa tạo lúc nãy. LƯU Ý 2 MẬT KHẨU ROOT VÀ USER KHÁC NHAU
 
 Bước 30: Giờ ta đã có thể chạy được Centos trên máy ảo VMware.
+
+[John_Gruber](https://en.wikipedia.org/wiki/John_Gruber "Markdown Creator")
