@@ -67,9 +67,11 @@ Xuống dòng với <br>
 <blockquote>"abc" ~ Ali</blockquote>
 ```
 
-- **Danh sách:** có 2 loại là danh sách có đánh số thứ tự < ol > và danh sách không đánh số thứ tự < ul >. Bên trong các thẻ danh sách này, các phần tử được đánh dấu với thẻ ```<li>```.
+- **Danh sách:** 
+có 2 loại là danh sách có đánh số thứ tự < ol > và danh sách không đánh số thứ tự < ul >. Bên trong các thẻ danh sách này, các phần tử được đánh dấu với thẻ ```<li>```.
 
-```<!-- Comment: Danh sách có sắp xếp thứ tự -->
+```
+<!-- Comment: Danh sách có sắp xếp thứ tự -->
 <ol>
         <li>Phần tử 1</li>
         <li>Phần tử 2</li>
@@ -83,6 +85,7 @@ Xuống dòng với <br>
 - **Liên kết:**
 
 ```<a href="địa chỉ liên kết">Đây là một liên kết</a>```
+
 ```<a href="địa chỉ liên kết" target="_blank">Liên kết này sẽ mở ở cửa sổ mới</a>```
 
 - *Ảnh:**
@@ -125,7 +128,7 @@ Các thẻ meta có thể xem thêm tại: [https://developer.mozilla.org/en-US/
 
 # CSS
 
-##CSS là gì?
+## CSS là gì?
 
 Nếu HTML được xem như là bộ xương của một website thì CSS chính là da thịt được đắp lên bộ xương đó, mục đích đơn giản là cho website trông đẹp đẽ và chuyên nghiệp hơn.
 
@@ -148,16 +151,20 @@ Là lựa chọn các thẻ HTML trên cấu trúc phân cấp của HTML. Vùng
 
 **2. Các vùng chọn CSS(selector) cần cho biết blogger**
 
-- **#ID**
+- **#ID** 
+
 Dấu # được sử dụng để chọn một thẻ HTML có định danh cụ thể (ID). Do đó, bản chất của việc sử dụng ID không thể tái sử dụng. Hãy chắc chắn rằng việc gán ID cho thẻ HTML và chọn thẻ này bằng ID này là cách duy nhất bạn có thể định dạng cho nó.
 ```<div id="vi-du">```
-- **.Class**
+- **.Class** 
+
 Dấu “.” đại diện cho tên lớp. Nhiều thẻ HTML có thể có cùng tên lớp. Do đó, sự khác nhau giữa ID và Class là: ID chỉ cho phép chọn 1 phần tử, còn Class cho phép bạn chọn nhiều thẻ HTML cùng lúc.
 ```<p class="grand-child">Yêu màu tím. Sống nội tâm. Hay khóc thầm. Nhưng không gay.</p>```
 - **A.Class**
+
 Vùng này giúp xác định tất cả các thẻ HTML cùng thuộc một lớp
 ```<p class="grand-child">Yêu màu tím. Sống nội tâm. Hay khóc thầm. Nhưng không gay.</p>```
 - **A B**
+
 Vùng này còn được gọi là vùng chọn hậu duệ (descendant). Vùng chọn này sẽ xác định tất cả các thẻ B nằm bên trong thẻ A không kể phân cấp, ngôi thứ như là con, là cháu, là chắt chút chít...
 ```
 <div id="vi-du">
@@ -169,6 +176,7 @@ Vùng này còn được gọi là vùng chọn hậu duệ (descendant). Vùng 
 </div>
 ```
 - **A > B**
+
 Vùng này còn được gọi là vùng chọn con (child), và có nét tương đồng với vùng chọn hậu duệ. Tuy nhiên vùng chọn này chỉ xác định tất cả các thẻ B là con trực tiếp của thẻ A, chứ không nằm bên trong thẻ khác.
 ```<div id="vi-du">
   <h2>Ali</h2>
@@ -188,4 +196,3 @@ Xem ví dụ trực quan với giải thích cụ thể hơn [tại đây]()
 - [CSS3 Selector Explained](http://www.456bereastreet.com/archive/200601/css_3_selectors_explained/) -  Giải nghĩa cách sử dụng các quy tắc vùng chọn trong CSS3.
 - [Ultimate CSS3](http://www.colorzilla.com/gradient-editor/) - Gradient – Công cụ tạo background dạng gradient bằng CSS3 rất đáng sử dụng.
 - [CSS3 Marker](http://www.css3maker.com/) - Tự tạo mã CSS3 nhanh chóng.
-- [Top 11 best CSS editor](http://www.hongkiat.com/blog/top-css-editors-reviewed/) - Danh sách các công cụ hỗ trợ viết CSS tốt nhất.
