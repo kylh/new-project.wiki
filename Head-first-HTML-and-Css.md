@@ -50,10 +50,16 @@ Cấu trúc của HTML rất đơn giản và logic, với bố cục **từ tr�
 ```
 - **Định dạng Text:**
 ```
-<b>Tô đậm</b>
-<i>In nghiêng</i>
-<strong>Tô đậm theo chuẩn web ngữ nghĩa</strong>
-<em>In nghiêm theo chuẩn web ngữ nghĩa</em>
+<b> - Bold text
+<strong> - Important text
+<i> - Italic text
+<em> - Emphasized text
+<mark> - Marked text
+<small> - Smaller text
+<del> - Deleted text
+<ins> - Inserted text
+<sub> - Subscript text
+<sup> - Superscript text
 ```
 - **Phân đoạn:**
 ```<!-- Comment: thẻ p dùng để đánh dấu đoạn văn,
@@ -68,7 +74,7 @@ Xuống dòng với <br>
 ```
 
 - **Danh sách:** 
-có 2 loại là danh sách có đánh số thứ tự < ol > và danh sách không đánh số thứ tự < ul >. Bên trong các thẻ danh sách này, các phần tử được đánh dấu với thẻ ```<li>```.
+có 2 loại là danh sách có đánh số thứ tự ```<ol>``` và danh sách không đánh số thứ tự ```<ul>```. Bên trong các thẻ danh sách này, các phần tử được đánh dấu với thẻ ```<li>```.
 
 ```
 <!-- Comment: Danh sách có sắp xếp thứ tự -->
@@ -92,39 +98,127 @@ có 2 loại là danh sách có đánh số thứ tự < ol > và danh sách kh�
 
 ```<img src="đường dẫn đến ảnh" alt="chú thích cho ảnh"/>```
 
+- **Màu sắc:**
+
+1. Text color: 
+```
+<h1 style="color:Tomato;">Hello World</h1>
+<p style="color:DodgerBlue;">Lorem ipsum...</p>
+<p style="color:MediumSeaGreen;">Ut wisi enim...</p>
+```
+2. Border color:
+```
+<h1 style="border:2px solid Tomato;">Hello World</h1>
+<h1 style="border:2px solid DodgerBlue;">Hello World</h1>
+<h1 style="border:2px solid Violet;">Hello World</h1>
+```
+3. Color value:
+```
+<h1 style="background-color:rgb(255, 99, 71);">...</h1>
+<h1 style="background-color:#ff6347;">...</h1>
+```
+4. CSS:
+```
+Use the HTML style attribute for inline styling
+Use the HTML <style> element to define internal CSS
+Use the HTML <link> element to refer to an external CSS file
+Use the HTML <head> element to store <style> and <link> elements
+Use the CSS color property for text colors
+Use the CSS font-family property for text fonts
+Use the CSS font-size property for text sizes
+Use the CSS border property for borders
+Use the CSS padding property for space inside the border
+Use the CSS margin property for space outside the border
+```
+5. Links:
+- links:
+```
+Use the <a> element to define a link
+Use the href attribute to define the link address
+Use the target attribute to define where to open the linked document
+Use the <img> element (inside <a>) to use an image as a link
+Use the mailto: scheme inside the href attribute to create a link that opens the user's email program
+```
+
+- Color link:
+
+Tại đây, một liên kết không được truy cập sẽ có màu xanh lục không có gạch dưới. Một liên kết đã truy cập sẽ có màu hồng không có gạch dưới. Một liên kết đang hoạt động sẽ có màu vàng và được gạch chân. Ngoài ra, khi di chuột qua một liên kết (a: hover), nó sẽ chuyển sang màu đỏ và được gạch chân:
+```
+<style>
+a:link {
+  color: green;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:visited {
+  color: pink;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+a:active {
+  color: yellow;
+  background-color: transparent;
+  text-decoration: underline;
+}
+</style>
+```
+- Bookmarks:
+```
+Use the id attribute (id="value") to define bookmarks in a page
+Use the href attribute (href="#value") to link to the bookmark
+```
+Ví dụ: 
+```<a href="#C4">Jump to Chapter 4</a>```
+You can also add a link to a bookmark on another page:
+```<a href="html_demo.html#C4">Jump to Chapter 4</a>```
+6. Images
+- Images: ```<img src="url" alt="alternatetext">```
+- Images maps: Khác với các thẻ <img> khác thì thẻ img map phải thêm thuộc tính ```usermap:```
+```
+<img src="workplace.jpg" alt="Workplace" usemap="#workmap">
+<map name="workmap">
+  <area shape="rect" coords="34,44,270,350" alt="Computer" href="computer.htm">
+</map>
+```
+Thuộc tính shape:
+```
+rect - defines a rectangular region
+circle - defines a circular region
+poly - defines a polygonal region
+default - defines the entire region
+```
+
+
 Bổ xung các thẻ có thể tìm hiểu thêm tại: [https://developer.mozilla.org/en-US/docs/Web/HTML/element](https://developer.mozilla.org/en-US/docs/Web/HTML/element)
 
-## Quy tắc viết HTML
-1. Phần ẩn của web: 
-- Khai báo ```<!DOCTYPE html>```
-- Khi báo ```<html lang="en"></html>```
-- Titler: Hiển thị tên, tiêu đề của web
-- meta: ```<meta charset="utf-8"/>``` (dùng để soạn thảo văn bản tiếng việt)
-- meta: ```<meta name="description" conten="Học HTML cơ bản" />```
-- meta: ```<meta name="author" content="Hùng Ký" />```
-- meta: ```<meta name="keywork" content="Học html/html cơ bản" />```
+Hoặc xem tại: [https://www.w3schools.com/html/default.asp](https://www.w3schools.com/html/default.asp)
 
-Các thẻ meta có thể xem thêm tại: [https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta)
-
-2. Phần hiển thị của web
-- body: Chứa toàn bộ nội dung văn bản của web
-- hình ảnh: ```<img src="link ảnh" titler="Chú thích ảnh" width="kích thước ảnh" height="kích thước ảnh" />```
-- video: 
+- **body:** Chứa toàn bộ nội dung văn bản của web
+- **hình ảnh:** ```<img src="link ảnh" titler="Chú thích ảnh" width="kích thước ảnh" height="kích thước ảnh" />```
+- **video:** 
 ```
 <video width="500px" height="auto" controls>
 <source src="link video" />
 </video>
 ```
-- video youtube: 
+- **video youtube:** 
 ```<iframe width="500px" height="auto" src="link youtube" frameboder ="0" allowfullscreen> </iframe>```
-- nhạc mp3: 
+- **nhạc mp3:**
 ```
 <audio controls>
 <source src="link nhạc" />
 </audio>
 ```
-- Chèn file pdf: ```<object></object>```
-- Chèn web: ```<iframe src="Link web" width="Kichsh thước" height="Kích thước" srolling="auto" ></frame>```
+- **Chèn file pdf:** ```<object></object>```
+- **Chèn web:** ```<iframe src="Link web" width="Kichsh thước" height="Kích thước" srolling="auto" ></frame>```
 
 # CSS
 
@@ -149,44 +243,7 @@ Là lựa chọn các thẻ HTML trên cấu trúc phân cấp của HTML. Vùng
 - **Thuộc tính (property):** Là yếu tố bạn muốn thay đổi ở các thẻ HTML thuộc vùng chọn. Danh sách thuộc tính có thể xem thêm tại [W3s](https://www.w3schools.com/cssref/default.asp)
 - **Giá trị (value):** Mỗi thuộc tính sẽ yêu cầu một giá trị khác nhau. Đó có thể là 1 từ khóa định sẵn ```(none, block)```, một tên màu hay mã màu, ```(black,white,#000,#fffff)```, hay một giá trị kích thước tính bằng ```px,em,rem,%,...```
 
-**2. Các vùng chọn CSS(selector) cần cho biết blogger**
 
-- **#ID** 
-
-Dấu # được sử dụng để chọn một thẻ HTML có định danh cụ thể (ID). Do đó, bản chất của việc sử dụng ID không thể tái sử dụng. Hãy chắc chắn rằng việc gán ID cho thẻ HTML và chọn thẻ này bằng ID này là cách duy nhất bạn có thể định dạng cho nó.
-```<div id="vi-du">```
-- **.Class** 
-
-Dấu “.” đại diện cho tên lớp. Nhiều thẻ HTML có thể có cùng tên lớp. Do đó, sự khác nhau giữa ID và Class là: ID chỉ cho phép chọn 1 phần tử, còn Class cho phép bạn chọn nhiều thẻ HTML cùng lúc.
-```<p class="grand-child">Yêu màu tím. Sống nội tâm. Hay khóc thầm. Nhưng không gay.</p>```
-- **A.Class**
-
-Vùng này giúp xác định tất cả các thẻ HTML cùng thuộc một lớp
-```<p class="grand-child">Yêu màu tím. Sống nội tâm. Hay khóc thầm. Nhưng không gay.</p>```
-- **A B**
-
-Vùng này còn được gọi là vùng chọn hậu duệ (descendant). Vùng chọn này sẽ xác định tất cả các thẻ B nằm bên trong thẻ A không kể phân cấp, ngôi thứ như là con, là cháu, là chắt chút chít...
-```
-<div id="vi-du">
-  <h2>Ali</h2>
-  *<p>Hello Wold.</p>*
-  <div>
-    *<p class="grand-child">Yêu màu tím. Sống nội tâm. Hay khóc thầm. Nhưng không gay.</p>*
-  </div>
-</div>
-```
-- **A > B**
-
-Vùng này còn được gọi là vùng chọn con (child), và có nét tương đồng với vùng chọn hậu duệ. Tuy nhiên vùng chọn này chỉ xác định tất cả các thẻ B là con trực tiếp của thẻ A, chứ không nằm bên trong thẻ khác.
-```<div id="vi-du">
-  <h2>Ali</h2>
-  *<p>Hello Wold.</p>*
-  <div>
-    <p class="grand-child">Yêu màu tím. Sống nội tâm. Hay khóc thầm. Nhưng không gay.</p>
-  </div>
-</div>
-```
-Xem ví dụ trực quan với giải thích cụ thể hơn [tại đây]()
 
 **3. Pro tips**
 - [CodemyUI](https://codemyui.com/) – Thư viện các snippet dành cho CSS.
