@@ -109,14 +109,18 @@ Các thẻ meta có thể xem thêm tại: [https://developer.mozilla.org/en-US/
 2. Phần hiển thị của web
 - body: Chứa toàn bộ nội dung văn bản của web
 - hình ảnh: ```<img src="link ảnh" titler="Chú thích ảnh" width="kích thước ảnh" height="kích thước ảnh" />```
-- video: ```<video width="500px" height="auto" controls>
+- video: 
+```<video width="500px" height="auto" controls>
 <source src="link video" />
-</video>```
+</video>
+```
 - video youtube: 
 ```<iframe width="500px" height="auto" src="link youtube" frameboder ="0" allowfullscreen> </iframe>```
-- nhạc mp3: ```<audio controls>
+- nhạc mp3: 
+```<audio controls>
 <source src="link nhạc" />
-</audio>```
+</audio>
+```
 - Chèn file pdf: ```<object></object>```
 - Chèn web: ```<iframe src="Link web" width="Kichsh thước" height="Kích thước" srolling="auto" ></frame>```
 
