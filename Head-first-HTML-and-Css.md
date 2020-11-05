@@ -1,6 +1,5 @@
 # HTML
 
-Trang web cần đọc kỹ: [https://developer.mozilla.org/en-US/docs/Web/HTML/element](https://developer.mozilla.org/en-US/docs/Web/HTML/element)
 
 ## HTML là gì?
 
@@ -23,7 +22,7 @@ Thẻ HTML được định nghĩa bằng một cặp từ khóa nằm giữa d�
 - <u>Thẻ gạch chân:</u>
     < u >A< /u>
 
-**1. Cấu trúc cây HTML cơ bản**
+**1. Cấu trúc cây HTML cơ bản:**
 
 Cấu trúc của HTML rất đơn giản và logic, với bố cục **từ trên xuống dưới, từ trái qua phải**, với 2 phần chính là **HEAD** và **BODY**. Các website viết bằng HTML đều tuân theo cấu trúc cơ bản như sau:
 
@@ -33,7 +32,7 @@ Cấu trúc của HTML rất đơn giản và logic, với bố cục **từ tr�
 - Thẻ **< body >** sẽ hiển thị nội dung của trang web. Đây là phần thông tin mà người dùng sẽ nhìn thấy khi trình duyệt đọc các mã HTML.
 - Mọi kí tự nằm giữa dấu **<!– và –>** sẽ được xem là thẻ comment và sẽ bị trình duyệt bỏ qua, không xử lý và không hiển thị.
 
-**2. Pro tips**
+**2. Pro tips:**
 - Luôn đóng thẻ sau khi đã mở. Điều này giúp hạn chế lỗi bất ngờ khi hiển thị trên trình duyệt.
 - Một số thẻ không có thẻ đóng, như thẻ <br>, thẻ <img>, <input>,…..
 - Cẩn thận gặp lỗi khi đóng thẻ, mở thẻ trong trường hợp có nhiều thẻ lồng nhau: < p >< h1 >Tiêu đề< /p >< /h1 >
@@ -53,7 +52,7 @@ Cấu trúc của HTML rất đơn giản và logic, với bố cục **từ tr�
 
 < h6 >Đề mục con 1.1.1.1.1< /h6 >
 
-- **Định dạng Text**
+- **Định dạng Text:**
 
 < b >Tô đậm< /b >
 
@@ -63,7 +62,7 @@ Cấu trúc của HTML rất đơn giản và logic, với bố cục **từ tr�
 
 < em >In nghiêm theo chuẩn web ngữ nghĩa< /em >
 
-- **Phân đoạn**
+- **Phân đoạn:**
 < !-- Comment: thẻ p dùng để đánh dấu đoạn văn,
 tách riêng với những đoạn text bình thường-- >
 < p >Đoạn văn bản< /p > 
@@ -87,3 +86,54 @@ Xuống dòng với < br >
         < li >Phần tử 2< /li >
 < /ul >
 
+- **Liên kết:**
+
+< a href="địa chỉ liên kết">Đây là một liên kết< /a >
+
+< a href="địa chỉ liên kết" target="_blank">Liên kết này sẽ mở ở cửa sổ mới< /a >
+
+- *Ảnh:**
+
+< img src="đường dẫn đến ảnh" alt="chú thích cho ảnh"/>
+
+Bổ xung các thẻ có thể tìm hiểu thêm tại: [https://developer.mozilla.org/en-US/docs/Web/HTML/element](https://developer.mozilla.org/en-US/docs/Web/HTML/element)
+
+## Quy tắc viết HTML
+1. Phần ẩn của web: 
+- Khai báo < !DOCTYPE html >
+- Khi báo < html lang="en">< /html >
+- Titler: Hiển thị tên, tiêu đề của web
+- meta: < meta charset="utf-8" / > (dùng để soạn thảo văn bản tiếng việt)
+- meta: < meta name="description" conten="Học HTML cơ bản" / >
+- meta: < meta name="author" content="Hùng Ký" / >
+- meta: < meta name="keywork" content="Học html/html cơ bản" />
+
+Các thẻ meta có thể xem thêm tại: [https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta)
+
+2. Phần hiển thị của web
+- body: Chứa toàn bộ nội dung văn bản của web
+- hình ảnh: < img src="link ảnh" titler="Chú thích ảnh" width="kích thước ảnh" height="kích thước ảnh" / >
+- video: < video width="500px" height="auto" controls>
+
+< source src="link video" />
+
+< /video >
+- video youtube: < iframe width="500px" height="auto" src="link youtube" frameboder ="0" allowfullscreen> < /iframe >
+- nhạc mp3: < audio controls> 
+
+< source src="link nhạc" / >
+< /audio >
+- Chèn file pdf: < object > < /object>
+- Chèn web: < iframe src="Link web" width="Kichsh thước" height="Kích thước" srolling="auto" >< /frame >
+
+# CSS
+
+##CSS là gì?
+
+Nếu HTML được xem như là bộ xương của một website thì CSS chính là da thịt được đắp lên bộ xương đó, mục đích đơn giản là cho website trông đẹp đẽ và chuyên nghiệp hơn.
+
+**CSS** là từ viết tắt của **Cascade Style Sheet**, là ngôn ngữ giúp trình duyệt hiểu được các thiết lập định dạng và bố cục cho trang web. CSS cho phép bạn điều khiển thiết kế của nhiều thành phần HTML chỉ với duy nhất 1 vùng chọn CSS. Điều này giúp giảm thiểu thời gian thiết kế và chỉnh sửa, khi bạn có thể tách biệt được cấu trúc (HTML) và định dạng (CSS).
+
+CSS cho phép bạn đưa các thông tin định nghĩa thẻ thông qua nhiều con đường khác nhau. Style có thể được quy định ở trong chỉ một thẻ HTML, được quy định trong 1 trang web hoặc ở trong một file CSS bên ngoài.
+
+**1. Thuộc tính cơ bản của CSS**
