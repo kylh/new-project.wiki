@@ -31,3 +31,11 @@ Cấu trúc của HTML rất đơn giản và logic, với bố cục **từ tr�
 - Thẻ **<head>** chứa tiêu đề và các thông tin khai báo, các thông tin ẩn khác.
 - Thẻ **<body>** sẽ hiển thị nội dung của trang web. Đây là phần thông tin mà người dùng sẽ nhìn thấy khi trình duyệt đọc các mã HTML.
 - Mọi kí tự nằm giữa dấu **<!– và –>** sẽ được xem là thẻ comment và sẽ bị trình duyệt bỏ qua, không xử lý và không hiển thị.
+
+
+    </style>
+    <body>
+        <div>TopDev tuyen dung IT hang dau.</div>
+        <div class="relative">TopDev tuyen dung IT hang dau.</div>
+        <div>TopDev tuyen dung IT hang dau.</div>
+    </body>
