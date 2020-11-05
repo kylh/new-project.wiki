@@ -109,8 +109,7 @@ Các thẻ meta có thể xem thêm tại: [https://developer.mozilla.org/en-US/
 2. Phần hiển thị của web
 - body: Chứa toàn bộ nội dung văn bản của web
 - hình ảnh: ```<img src="link ảnh" titler="Chú thích ảnh" width="kích thước ảnh" height="kích thước ảnh" />```
-- video: 
-```<video width="500px" height="auto" controls>
+- video: ```<video width="500px" height="auto" controls>
 <source src="link video" />
 </video>```
 - video youtube: 
