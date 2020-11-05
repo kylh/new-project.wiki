@@ -16,11 +16,11 @@ Thẻ HTML được định nghĩa bằng một cặp từ khóa nằm giữa d�
 **VD: **
 
 - **Thẻ in đậm:**
-    < b >A< /b >
+    ```<b>A</b>```
 - *Thẻ in nghiêng:*
-    < i >A< /i >
+    ```<i>A</i>```
 - <u>Thẻ gạch chân:</u>
-    < u >A< /u>
+    ```<u>A</u>```
 
 **1. Cấu trúc cây HTML cơ bản:**
 
@@ -35,7 +35,7 @@ Cấu trúc của HTML rất đơn giản và logic, với bố cục **từ tr�
 **2. Pro tips:**
 - Luôn đóng thẻ sau khi đã mở. Điều này giúp hạn chế lỗi bất ngờ khi hiển thị trên trình duyệt.
 - Một số thẻ không có thẻ đóng, như thẻ ```<br>```, thẻ ```<img>```, ```<input>```,…..
-- Cẩn thận gặp lỗi khi đóng thẻ, mở thẻ trong trường hợp có nhiều thẻ lồng nhau: < p >< h1 >Tiêu đề< /p >< /h1 >
+- Cẩn thận gặp lỗi khi đóng thẻ, mở thẻ trong trường hợp có nhiều thẻ lồng nhau: ```<p><h1>Tiêu đề</p></h1>```
 
 **3. Các tag HTML cần biết cho blogger:**
 - **Đề mục:** Có 6 loại đề mục tất cả với mức độ nhấn mạnh giảm dần từ ```<h1>``` đến ```<h6>```. 
@@ -50,14 +50,11 @@ Cấu trúc của HTML rất đơn giản và logic, với bố cục **từ tr�
 ```
 - **Định dạng Text:**
 ```
-< b >Tô đậm< /b >
-
-< i >In nghiêng< /i >
-
-< strong >Tô đậm theo chuẩn web ngữ nghĩa< /strong >
-
-< em >In nghiêm theo chuẩn web ngữ nghĩa< /em >
-
+<b>Tô đậm</b>
+<i>In nghiêng</i>
+<strong>Tô đậm theo chuẩn web ngữ nghĩa</strong>
+<em>In nghiêm theo chuẩn web ngữ nghĩa</em>
+```
 - **Phân đoạn:**
 ```<!-- Comment: thẻ p dùng để đánh dấu đoạn văn,
 tách riêng với những đoạn text bình thường-->
@@ -67,7 +64,7 @@ tách riêng với những đoạn text bình thường-->
 Xuống dòng với <br>
  
 <!-- Comment: trích dẫn từ nguồn khác -->
-<blockquote>"Tôi chuẩn man" ~ Cao Thái Sơn</blockquote>
+<blockquote>"abc" ~ Ali</blockquote>
 ```
 
 - **Danh sách:** có 2 loại là danh sách có đánh số thứ tự < ol > và danh sách không đánh số thứ tự < ul >. Bên trong các thẻ danh sách này, các phần tử được đánh dấu với thẻ ```<li>```.
