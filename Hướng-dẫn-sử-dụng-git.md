@@ -31,7 +31,7 @@
 2. Tạo 1 Repository mới. (Remote Repository)
 3. Tạo Local Repository.
 4. Chuyển đến Terminal của thư mục muốn tạo Repository. Sử dụng lệnh **git init**
-5. Tiếp theo sử dụng lệnh **git remote origin** để thực hiện việc kết nối tới Remote Repository
+5. Tiếp theo sử dụng lệnh **git remote add origin 'link Reporitory trên Git'** để thực hiện việc kết nối tới Remote Repository
 6. Tạo 1 file README.md trên Local Repository(mục đích nhằm viết các mô tả mục đích của dự án vào file này)
 7. Đưa file README.md lên trên Git bằng câu lệnh **git add README.md**
 8. Sử dụng câu lệnh **git commit -m "nội dung commit"** để lưu lại các thay đổi.
