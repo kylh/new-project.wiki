@@ -43,4 +43,4 @@
 3. Merge banch: **git merge <commit>**
 4. Xóa branch: **git branch -d 'tên branch muốn xóa'**
 
-Tài liệu bổ xung có thể xem tại: https://backlog.com/git-tutorial/vn/stepup/stepup1_1.html[https://backlog.com/git-tutorial/vn/stepup/stepup1_1.html]
+Tài liệu bổ xung có thể xem tại: https://backlog.com/git-tutorial/vn/stepup/stepup1_1.html[https://backlog.com/git-tutorial/vn/stepup/stepup1_1.html
