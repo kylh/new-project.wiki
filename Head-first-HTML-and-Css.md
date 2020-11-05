@@ -110,14 +110,16 @@ Các thẻ meta có thể xem thêm tại: [https://developer.mozilla.org/en-US/
 - body: Chứa toàn bộ nội dung văn bản của web
 - hình ảnh: ```<img src="link ảnh" titler="Chú thích ảnh" width="kích thước ảnh" height="kích thước ảnh" />```
 - video: 
-```<video width="500px" height="auto" controls>
+```
+<video width="500px" height="auto" controls>
 <source src="link video" />
 </video>
 ```
 - video youtube: 
 ```<iframe width="500px" height="auto" src="link youtube" frameboder ="0" allowfullscreen> </iframe>```
 - nhạc mp3: 
-```<audio controls>
+```
+<audio controls>
 <source src="link nhạc" />
 </audio>
 ```
@@ -143,7 +145,7 @@ VÙNG-CHỌN {
 ```
 Cú pháp cơ bản ủa Css gồm 3 phần:
 - **Vùng chọn (selector):**
-Là lựa chọn các thẻ HTML trên cấu trúc phân cấp của HTML. Vùng được chọn có thể được tạo ra dựa trên nhiều yếu tố như định danh (id), tên lớp (class), quan hệ cha-con-hậu duệ... có thể xem một số ví dụ trực quan về chọn vùng CSS [W3s](https://www.w3schools.com/cssref/css_selectors.asp)
+Là lựa chọn các thẻ HTML trên cấu trúc phân cấp của HTML. Vùng được chọn có thể được tạo ra dựa trên nhiều yếu tố như định danh (id), tên lớp (class), quan hệ cha-con-hậu duệ... có thể xem một số ví dụ trực quan về chọn vùng CSS tại [W3s](https://www.w3schools.com/cssref/css_selectors.asp)
 - **Thuộc tính (property):** Là yếu tố bạn muốn thay đổi ở các thẻ HTML thuộc vùng chọn. Danh sách thuộc tính có thể xem thêm tại [W3s](https://www.w3schools.com/cssref/default.asp)
 - **Giá trị (value):** Mỗi thuộc tính sẽ yêu cầu một giá trị khác nhau. Đó có thể là 1 từ khóa định sẵn ```(none, block)```, một tên màu hay mã màu, ```(black,white,#000,#fffff)```, hay một giá trị kích thước tính bằng ```px,em,rem,%,...```
 
@@ -171,7 +173,7 @@ Vùng này còn được gọi là vùng chọn hậu duệ (descendant). Vùng 
 ```
 - **A > B**
 Vùng này còn được gọi là vùng chọn con (child), và có nét tương đồng với vùng chọn hậu duệ. Tuy nhiên vùng chọn này chỉ xác định tất cả các thẻ B là con trực tiếp của thẻ A, chứ không nằm bên trong thẻ khác.
-<div id="vi-du">
+```<div id="vi-du">
   <h2>Ali</h2>
   *<p>Hello Wold.</p>*
   <div>
