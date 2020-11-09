@@ -7,6 +7,7 @@
 Cho phép di chuyển các phần tử bằng chuột.
 
 1. Default functionality
+
 ```
 <script>
   $(function() {
@@ -23,6 +24,7 @@ Cho phép di chuyển các phần tử bằng chuột.
 [link demo](https://jqueryui.com/draggable/)
 
 2. Auto-scroll
+
 Khi kéo phần tử tới cuối trang, tự động scroll xuống tiếp đến khi dừng chuột(Có thể kéo mở rộng xuống dưới hoặc sang phải)
 ```
 $( function() {
@@ -49,6 +51,7 @@ $( function() {
 [Link demo](https://jqueryui.com/draggable/#scroll)
 
 3. Constrain Movement
+
 Thiết lập kéo theo hướng được chỉ định hoặc khoanh vùng phạm vi hoạt động của phần tử.
 
 ```
@@ -86,6 +89,7 @@ $( function() {
 [Link demo](https://jqueryui.com/draggable/#constrain-movement)
 
 4. Cursor style
+
 Vị trí con trỏ đối với phần tử khi kéo thả.
 
 ```
@@ -112,6 +116,7 @@ $( function() {
 [Link demo](https://jqueryui.com/draggable/#cursor-style)
 
 5. Events
+
 Ví dụ code sau sẽ hiển thị 3 trạng thái của hoạt động kéo thả là:
 - số lần kéo
 - khoảng cách đã kéo
@@ -164,7 +169,8 @@ $( function() {
 ```
 [Link demo](https://jqueryui.com/draggable/#events)
 
-7. Handles
+6. Handles
+
 Xác định điểm cho phép kéo đối tượng.
 ```
 <script>
@@ -188,7 +194,8 @@ Xác định điểm cho phép kéo đối tượng.
 ```
 [Link demo](https://jqueryui.com/draggable/#handle)
 
-8. jQuery UI Draggable + Sortable
+7. jQuery UI Draggable + Sortable
+
 Kéo thả các đối tượng liền mạch(luôn gọn gàng)
 ```
 <script>
@@ -220,7 +227,8 @@ Kéo thả các đối tượng liền mạch(luôn gọn gàng)
 ```
 [Link demo](https://jqueryui.com/draggable/#sortable)
 
-9. Revert position
+8. Revert position
+
 Thả chuột ra thì đối tượng về vị trí ban đầu.
 
 ```
@@ -241,7 +249,8 @@ Thả chuột ra thì đối tượng về vị trí ban đầu.
 ```
 [Link demo](https://jqueryui.com/draggable/#revert)
 
-10. Snap to element or grid
+9. Snap to element or grid
+
 Thuộc tính này khiến đối tượng có thể bám vào một phần tử nào đó hoặc cách thức di chuyển của đối tượng.
 ```
 <script>
@@ -284,7 +293,8 @@ Thuộc tính này khiến đối tượng có thể bám vào một phần tử
 ```
 [Link demo](https://jqueryui.com/draggable/#snap-to)
 
-11. Visual feedback
+10. Visual feedback
+
 Hiển thị demo vị trí đối tượng sau khi kéo.
 
 ```
@@ -369,6 +379,7 @@ Tạo 1 phần tử cho phép kéo bất kỳ phần tử DOM nào đến.
 [Link demo](https://jqueryui.com/droppable/)
 
 2. Accept
+
 Tạo 1 phần tử DOM được chỉ định để kéo.
 
 ```
@@ -406,6 +417,7 @@ Tạo 1 phần tử DOM được chỉ định để kéo.
 [Link demo](https://jqueryui.com/droppable/#accepted-elements)
 
 3. Prevent propagation
+
 Khi làm việc với các tập tin thả xuống lồng nhau - ví dụ: bạn có thể có cấu trúc thư mục có thể chỉnh sửa được hiển thị dưới dạng cây, với các nút thư mục và tài liệu - tùy chọn greedy được đặt thành true ngăn sự lan truyền sự kiện khi có thể kéo thả trên một nút con (có thể kéo xuống).
 
 Mô tả: có 2 trường hợp:
@@ -469,6 +481,7 @@ Mô tả: có 2 trường hợp:
 [Link demo](https://jqueryui.com/droppable/#propagation)
 
 4. Revert dranggable position
+
 Trả lại vị trí ban đầu và giữ nguyên nếu kéo đến đúng vị trí chỉ định cho phép.
 ```
 <script>
@@ -507,6 +520,7 @@ Trả lại vị trí ban đầu và giữ nguyên nếu kéo đến đúng vị
 [Link demo](https://jqueryui.com/droppable/#revert)
 
 5. Simple photo manager
+
 Bạn có thể xóa hình ảnh bằng cách kéo nó vào Trash hoặc chọn ấn thùng rác ở ảnh.
 
 Bạn có thể revert lại hình ảnh bằng cách kéo nó ra khỏi Trash hoặc chọn revert ở từng ảnh
@@ -663,6 +677,7 @@ Bạn có thể phóng to hình ảnh nếu chọn chức năng phóng to.
 [Link demo](https://jqueryui.com/droppable/#photo-manager)
 
 6. Visual feedback
+
 Hiển thị demo khi kéo DOM qua các vị trí chỉ chịnh.
 
 ```
